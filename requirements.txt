@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy
+Pillow
+matplotlib
+tensorboard
+tqdm
+requests
+tiktoken
+fvcore
